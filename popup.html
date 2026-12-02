@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ChatGPT Message Outline</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <main>
+    <div class="brand"><div class="mark">C</div><div><h1>Message Times &amp; Outline</h1><p>Runs locally in your browser</p></div></div>
+    <section><div class="status"><span class="dot"></span><span id="status">Checking the current page…</span></div><p>On a ChatGPT conversation page, available timestamps appear above messages. Use the collapsible outline on the right to jump to a message.</p></section>
+    <section class="privacy"><strong>Privacy</strong><p>The extension makes no network requests and does not connect to a remote server. It reads timestamps from ChatGPT page state already loaded in your browser. Only message IDs and timestamps cross the extension bridge; message text stays local and is used only to create outline titles.</p></section>
+    <footer>ChatGPT page changes may affect timestamp detection. If a timestamp is unavailable in the page state, the extension displays “Timestamp unavailable.”</footer>
+  </main>
+  <script src="popup.js"></script>
+</body></html>
